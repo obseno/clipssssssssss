@@ -1,0 +1,174 @@
+/* ======= Estilos generales ======= */
+body.index {
+  background-color: rgb(5, 110, 135);
+  font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-size: 50px;
+}
+
+p {
+  font-size: 20px;
+}
+
+img {
+  width: 400px;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px;
+  display: block;
+}
+
+/* ======= Secciones de juegos ======= */
+.juegos {
+  display: grid;
+  grid-template-columns: 1fr 1fr 200px;
+  justify-content: center;
+  
+  
+  margin-top: 200px;
+  gap: 50px; 
+  
+}
+
+
+.juegos article {
+  display: flex;
+  justify-content: center;
+  border-radius: auto;
+  
+}
+
+
+.juego h2 {
+  position: relative;
+  bottom: 30%;
+  left: 50%;
+  pointer-events: none;
+  width: fit-content;
+  white-space: nowrap;
+ }
+
+ img {
+  width: 400px;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px;
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 10px 20px rgba(0,0,0.5); 
+}
+ 
+
+/* ======= Clips ======= */
+.clips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 200px;
+  margin-left: 150px;
+  width: fit-content;
+  
+  
+}
+.clips h2 {
+  text-align: center
+   
+}
+
+video {
+  transition: filter 0.3s ease, transform 0.3s ease;
+  border-radius: 10px;
+}
+
+video:hover {
+  filter: brightness(1.2);
+  transform: scale(1.03);
+}
+
+/* ======= Títulos ======= */
+.tituloH1 {
+  margin: 75px 0 110px 0;
+  margin-top: 100px;
+  
+}
+
+/* ======= Footer ======= */
+#contacto {
+  padding:10px 20px;
+  background-color: darkgoldenrod;
+  width: fit-content;
+  margin: 20px;
+  border-radius: 25px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* ======= Navegación ======= */
+
+.inicio-contacto{
+  position: fixed;      
+  top: 0;                
+  left: 0;
+  z-index: 1000;
+
+}
+
+.inicio-contacto ul {
+  display: flex;           
+  gap: 10px;               
+  list-style: none;
+  margin: 0;
+  padding: 10px;           
+}
+
+.inicio-contacto li {
+  background-color: #8B0000; 
+  padding: 5px 10px;         
+  border-radius: 5px;        
+}
+
+.inicio-contacto a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.inicio-contacto li {
+  background-color: #8B0000;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.inicio-contacto li:hover {
+  background-color: crimson;
+  transform: scale(1.1);
+}
+
+
+
+/* ======= Fondos de páginas ======= */
+.pagina-lol,
+.pagina-dbd {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: blanchedalmond;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagina-lol {
+  background-image: url("../imagenes/Lol-background.jpg");
+}
+
+.pagina-dbd {
+  background-image: url("../imagenes/fondo-dbd.jpg");
+}
